@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!--
+    VERIFICACIÓN DE SEGURIDAD de la app Rumbo (Cloudflare Turnstile). La app la abre dentro de un WebView en
+    "Crear cuenta", "Entrar" y "Olvidé mi contraseña"; ver src/auth/captcha.ts y src/components/human-check.tsx.
+    Política de seguridad: solo scripts de este sitio y de Cloudflare (nada en línea).
+  -->
+  <meta
+    http-equiv="Content-Security-Policy"
+    content="default-src 'none'; script-src 'self' https://challenges.cloudflare.com; frame-src https://challenges.cloudflare.com; connect-src https://challenges.cloudflare.com; style-src 'unsafe-inline'"
+  />
+  <meta name="referrer" content="no-referrer" />
+  <meta name="robots" content="noindex" />
+  <title>Verificación · Rumbo</title>
+  <style>
+    html, body { margin: 0; padding: 0; background: transparent; overflow: hidden; }
+    #w { width: 100%; }
+    #fuera { font-family: system-ui, sans-serif; padding: 16px; color: #1c2b27; }
+  </style>
+</head>
+<body>
+  <div id="w"></div>
+  <p id="fuera" hidden>
+    Esta página la usa la app Rumbo para comprobar que eres una persona al crear tu cuenta o iniciar sesión.
+    No necesitas abrirla aquí. <a href="index.html">Ir a Rumbo</a>
+  </p>
+  <script src="verificacion.js"></script>
+  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=rumboTurnstileLoad" async defer></script>
+</body>
+</html>

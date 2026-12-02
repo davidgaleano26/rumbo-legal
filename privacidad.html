@@ -124,6 +124,14 @@
     Estos datos los guarda nuestro proveedor <strong>Supabase</strong>. Si entras con Google o Apple, ellos te piden
     autorización y nos envían tu nombre y correo; tu contraseña de Google o Apple nunca llega a Rumbo.
   </p>
+  <p>
+    <strong>Verificación de seguridad:</strong> al crear una cuenta, entrar con correo y contraseña o pedir una
+    contraseña nueva, Rumbo muestra una verificación de <strong>Cloudflare Turnstile</strong> para comprobar que eres
+    una persona y no un programa que crea cuentas falsas o envía correos masivos. Para eso Cloudflare recibe datos
+    técnicos de tu conexión y de tu teléfono (como la dirección IP y características del navegador interno), con
+    <strong>fines de seguridad</strong> y bajo su propia política de privacidad. Esa verificación <strong>no recibe tu
+    correo, tu contraseña ni tus datos financieros</strong>. Entrar con Google o Apple no la usa.
+  </p>
 
   <h2>5. Suscripción Premium</h2>
   <p>
@@ -149,6 +157,8 @@
   <ul>
     <li><strong>Supabase</strong>: cuentas de usuario.</li>
     <li><strong>RevenueCat</strong>: estado de la suscripción.</li>
+    <li><strong>Cloudflare</strong>: verificación de seguridad al crear cuenta, entrar con correo o recuperar la
+      contraseña (datos técnicos de la conexión, nunca tu correo ni tus datos financieros).</li>
     <li><strong>Google y Apple</strong>: si entras con su cuenta o compras a través de su tienda. Google también, si usas
       el dictado por voz (lo recibe su servicio de dictado, no Rumbo).</li>
   </ul>
